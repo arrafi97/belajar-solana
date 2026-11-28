@@ -1,0 +1,1343 @@
+{
+  "_catatan": "Glosarium Belajar Solana. Sumber kebenaran untuk GLOSARIUM.md (dibuat ulang dengan `npm run glosarium`).",
+  "istilah": [
+    {
+      "en": "Blockchain",
+      "id": "rantai blok",
+      "arti": "Buku besar digital yang disimpan bersama oleh banyak komputer. Data dikelompokkan dalam blok yang saling terhubung, sehingga riwayatnya sulit diubah.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Ledger",
+      "id": "buku besar",
+      "arti": "Catatan lengkap semua transaksi dan keadaan akun di sebuah blockchain.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Node",
+      "id": "node / simpul",
+      "arti": "Komputer yang menjalankan perangkat lunak Solana dan terhubung ke jaringan.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Validator",
+      "id": "validator",
+      "arti": "Node yang ikut memeriksa transaksi, memberi suara, dan menghasilkan blok. Validator mendapat imbalan dari biaya dan staking.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Cluster",
+      "id": "klaster",
+      "arti": "Sekumpulan validator yang menjalankan satu buku besar yang sama, misalnya mainnet, devnet, atau testnet.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Mainnet",
+      "id": "jaringan utama",
+      "arti": "Klaster utama Solana tempat SOL bernilai uang sungguhan. Dulu disebut mainnet-beta.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Devnet",
+      "id": "jaringan pengembang",
+      "arti": "Klaster untuk developer bereksperimen. SOL di devnet gratis (dari faucet) dan tidak bernilai.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Testnet",
+      "id": "jaringan uji",
+      "arti": "Klaster tempat fitur validator baru diuji. Lebih sering direset dan kurang stabil.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Localnet",
+      "id": "jaringan lokal",
+      "arti": "Validator yang berjalan di komputermu sendiri untuk pengujian, misalnya dengan solana-test-validator.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Decentralization",
+      "id": "desentralisasi",
+      "arti": "Keadaan ketika kendali jaringan tersebar ke banyak pihak, bukan dipegang satu perusahaan atau orang.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Censorship resistance",
+      "id": "tahan sensor",
+      "arti": "Sifat jaringan yang membuat transaksi sulit diblokir oleh pihak tertentu.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Permissionless",
+      "id": "tanpa izin",
+      "arti": "Siapa pun boleh ikut memakai atau membangun di jaringan tanpa perlu meminta izin.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Web3",
+      "id": "Web3",
+      "arti": "Sebutan untuk aplikasi internet yang memakai blockchain, sehingga pengguna memegang aset dan datanya sendiri.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "dApp (decentralized application)",
+      "id": "aplikasi terdesentralisasi",
+      "arti": "Aplikasi yang logika utamanya berjalan di blockchain lewat program (smart contract).",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Smart contract",
+      "id": "kontrak pintar",
+      "arti": "Kode yang disimpan dan dijalankan di blockchain. Di Solana disebut program.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Gas",
+      "id": "gas",
+      "arti": "Istilah dari Ethereum untuk biaya komputasi transaksi. Di Solana, padanannya adalah biaya transaksi dan compute unit.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Throughput",
+      "id": "kapasitas proses",
+      "arti": "Jumlah transaksi yang bisa diproses jaringan per detik.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Latency",
+      "id": "latensi",
+      "arti": "Waktu tunggu antara mengirim transaksi dan transaksi itu diproses.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Open source",
+      "id": "sumber terbuka",
+      "arti": "Kode yang bisa dilihat, dipakai, diubah, dan dibagikan ulang oleh siapa pun sesuai lisensinya.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Public good",
+      "id": "barang publik",
+      "arti": "Sesuatu yang bermanfaat dan bisa dipakai semua orang secara gratis, misalnya kursus atau pustaka open source.",
+      "kategori": "Dasar"
+    },
+    {
+      "en": "Account",
+      "id": "akun",
+      "arti": "Tempat penyimpanan data di Solana. Setiap akun punya alamat, saldo lamport, data, pemilik (owner), dan penanda executable.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Address",
+      "id": "alamat",
+      "arti": "Identitas unik akun sepanjang 32 byte, biasanya ditulis dalam base58.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Public key (Pubkey)",
+      "id": "kunci publik",
+      "arti": "Bagian keypair yang boleh dibagikan. Alamat akun biasa adalah kunci publiknya.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Owner",
+      "id": "pemilik",
+      "arti": "Program yang berhak mengubah data akun dan mengurangi saldonya. Bukan orang, melainkan program.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Lamports",
+      "id": "lamport",
+      "arti": "Satuan terkecil SOL. 1 SOL = 1.000.000.000 lamport. Dinamai dari Leslie Lamport.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Account data",
+      "id": "data akun",
+      "arti": "Deretan byte yang disimpan di akun. Isinya ditentukan oleh program pemilik akun.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Executable",
+      "id": "dapat dijalankan",
+      "arti": "Penanda pada akun. Jika bernilai true, akun tersebut adalah program.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Rent",
+      "id": "sewa",
+      "arti": "Deposit SOL yang harus disimpan di akun sebanding dengan ukuran datanya. Kembali saat akun ditutup.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Rent-exempt",
+      "id": "bebas sewa",
+      "arti": "Keadaan akun yang saldonya sudah mencapai saldo minimum, sehingga boleh tetap ada di jaringan.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Rent-exempt minimum",
+      "id": "saldo minimum bebas sewa",
+      "arti": "Saldo minimum yang wajib dimiliki akun sesuai ukuran datanya. Tanyakan nilainya lewat RPC getMinimumBalanceForRentExemption.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "System account",
+      "id": "akun sistem",
+      "arti": "Akun yang dimiliki System Program, misalnya wallet biasa. Hanya akun seperti ini yang bisa membayar biaya transaksi.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Data account",
+      "id": "akun data",
+      "arti": "Akun yang bukan program, dipakai program untuk menyimpan keadaan (state).",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Program account",
+      "id": "akun program",
+      "arti": "Akun yang berisi kode program yang bisa dijalankan.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Sysvar",
+      "id": "variabel sistem",
+      "arti": "Akun khusus berisi informasi jaringan, misalnya waktu (Clock) atau tarif sewa (Rent).",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "State",
+      "id": "keadaan",
+      "arti": "Data yang disimpan dan diubah oleh program dari waktu ke waktu.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Account model",
+      "id": "model akun",
+      "arti": "Cara Solana menyimpan semua data di dalam akun yang terpisah dari kode program.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Writable account",
+      "id": "akun yang dapat ditulis",
+      "arti": "Akun yang ditandai boleh berubah (saldo atau datanya) dalam sebuah transaksi.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Read-only account",
+      "id": "akun baca saja",
+      "arti": "Akun yang hanya dibaca dan tidak boleh berubah dalam transaksi tersebut.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Close account",
+      "id": "menutup akun",
+      "arti": "Mengosongkan data akun dan menarik semua lamport-nya, sehingga deposit sewa kembali.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Space",
+      "id": "ukuran (space)",
+      "arti": "Jumlah byte data yang dialokasikan untuk sebuah akun.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Base58",
+      "id": "base58",
+      "arti": "Cara menulis byte sebagai teks memakai 58 karakter. Karakter yang mirip (0, O, I, l) sengaja dihilangkan.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Base64",
+      "id": "base64",
+      "arti": "Cara menulis byte sebagai teks memakai 64 karakter. Sering dipakai untuk mengirim transaksi lewat RPC.",
+      "kategori": "Akun dan data"
+    },
+    {
+      "en": "Keypair",
+      "id": "pasangan kunci",
+      "arti": "Pasangan kunci privat dan kunci publik. Kunci privat dipakai untuk menandatangani.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Private key / Secret key",
+      "id": "kunci privat",
+      "arti": "Kunci rahasia yang memberi kendali penuh atas akun. Jangan pernah dibagikan.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Seed phrase / Mnemonic",
+      "id": "frasa pemulihan",
+      "arti": "Daftar 12 atau 24 kata yang bisa membuat ulang kunci-kunci wallet. Rahasiakan dan simpan offline.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Wallet",
+      "id": "dompet",
+      "arti": "Aplikasi yang menyimpan kunci privat dan membantu menandatangani transaksi, misalnya Phantom, Solflare, atau Backpack.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Hot wallet",
+      "id": "dompet online",
+      "arti": "Wallet yang kuncinya tersimpan di perangkat yang terhubung internet. Praktis, tetapi lebih berisiko.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Cold wallet / Hardware wallet",
+      "id": "dompet offline / dompet perangkat keras",
+      "arti": "Wallet yang kuncinya disimpan di perangkat terpisah yang tidak terhubung internet.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Signer",
+      "id": "penanda tangan",
+      "arti": "Akun yang wajib menandatangani transaksi. Di Solana Kit, juga berarti objek yang bisa menandatangani.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Signature",
+      "id": "tanda tangan",
+      "arti": "Bukti kriptografis 64 byte bahwa pemilik kunci privat menyetujui sebuah pesan atau transaksi.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Ed25519",
+      "id": "Ed25519",
+      "arti": "Algoritma kriptografi kurva eliptik yang dipakai Solana untuk keypair dan tanda tangan.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Derivation path",
+      "id": "jalur turunan",
+      "arti": "Aturan untuk menurunkan banyak kunci dari satu seed phrase. Wallet Solana umumnya memakai m/44'/501'/...",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Custodial",
+      "id": "kustodian",
+      "arti": "Layanan yang memegang kunci untukmu, misalnya bursa. Kamu harus memercayai pihak tersebut.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Non-custodial / Self-custody",
+      "id": "nonkustodian / simpan sendiri",
+      "arti": "Kamu sendiri yang memegang kunci dan bertanggung jawab atas keamanannya.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Vanity address",
+      "id": "alamat cantik",
+      "arti": "Alamat yang sengaja dicari agar diawali atau diakhiri huruf tertentu.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Multisig",
+      "id": "multitanda tangan",
+      "arti": "Akun atau program yang butuh persetujuan dari beberapa kunci sebelum dana bisa dipindahkan.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Sign message",
+      "id": "menandatangani pesan",
+      "arti": "Menandatangani teks biasa, misalnya untuk login ke situs. Tidak memindahkan dana, tetapi tetap baca isinya.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Connect wallet",
+      "id": "menghubungkan wallet",
+      "arti": "Memberi situs izin melihat alamat wallet-mu. Bukan izin memindahkan dana.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Airdrop (devnet)",
+      "id": "airdrop (devnet)",
+      "arti": "Pengiriman SOL gratis untuk pengujian. Di devnet sekarang lewat faucet web resmi, bukan lewat RPC.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Faucet",
+      "id": "keran SOL uji",
+      "arti": "Layanan yang membagikan SOL devnet atau testnet secara gratis untuk pengujian.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Keypair file",
+      "id": "berkas keypair",
+      "arti": "Berkas JSON berisi 64 byte (kunci privat + kunci publik) yang dipakai Solana CLI. Jangan pernah di-commit ke Git.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Burner wallet",
+      "id": "wallet sekali pakai",
+      "arti": "Wallet sementara untuk percobaan, tanpa dana penting di dalamnya.",
+      "kategori": "Kunci dan wallet"
+    },
+    {
+      "en": "Transaction",
+      "id": "transaksi",
+      "arti": "Paket berisi satu atau lebih instruksi beserta tanda tangan yang menyetujuinya. Dijalankan secara atomik.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Instruction",
+      "id": "instruksi",
+      "arti": "Perintah untuk satu program: program yang dipanggil, akun yang dipakai, dan data masukan.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Message",
+      "id": "pesan transaksi",
+      "arti": "Bagian transaksi yang ditandatangani: daftar akun, recent blockhash, dan instruksi.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Fee payer",
+      "id": "pembayar biaya",
+      "arti": "Akun yang membayar biaya transaksi. Tanda tangannya selalu menjadi tanda tangan pertama.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Transaction signature / Transaction ID",
+      "id": "ID transaksi",
+      "arti": "Tanda tangan pertama sebuah transaksi, dipakai untuk mencari transaksi tersebut di explorer.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Recent blockhash",
+      "id": "blockhash terbaru",
+      "arti": "Hash blok terbaru yang dicantumkan di transaksi sebagai stempel waktu. Berlaku selama 150 blok.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Blockhash",
+      "id": "blockhash",
+      "arti": "Sidik jari (hash) unik sebuah blok.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Last valid block height",
+      "id": "tinggi blok valid terakhir",
+      "arti": "Batas tinggi blok setelah itu transaksi dengan blockhash tertentu tidak akan diproses lagi.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Atomic",
+      "id": "atomik",
+      "arti": "Semua instruksi dalam transaksi berhasil bersama, atau semuanya dibatalkan.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Base fee",
+      "id": "biaya dasar",
+      "arti": "5.000 lamport untuk setiap tanda tangan dalam transaksi. Separuh dibakar, separuh untuk validator.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Priority fee / Prioritization fee",
+      "id": "biaya prioritas",
+      "arti": "Biaya tambahan opsional agar transaksi didahulukan saat jaringan ramai.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Compute unit (CU)",
+      "id": "unit komputasi",
+      "arti": "Satuan kerja komputasi yang dipakai sebuah transaksi atau instruksi.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Compute budget",
+      "id": "anggaran komputasi",
+      "arti": "Batas unit komputasi yang boleh dipakai sebuah transaksi.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Micro-lamport",
+      "id": "mikro-lamport",
+      "arti": "Sepersejuta lamport. Dipakai untuk menentukan harga per unit komputasi.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Versioned transaction",
+      "id": "transaksi berversi",
+      "arti": "Format transaksi dengan nomor versi (v0, v1) yang menambah kemampuan dibanding format lama (legacy).",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Legacy transaction",
+      "id": "transaksi lama (legacy)",
+      "arti": "Format transaksi asli Solana sebelum ada versi.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Address Lookup Table (ALT)",
+      "id": "tabel pencarian alamat",
+      "arti": "Tabel di blockchain yang menyimpan daftar alamat, sehingga transaksi v0 bisa memuat lebih banyak akun.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Simulation",
+      "id": "simulasi",
+      "arti": "Menjalankan transaksi secara uji coba tanpa benar-benar mengirimkannya, untuk melihat hasil dan error.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Preflight",
+      "id": "pemeriksaan awal",
+      "arti": "Simulasi otomatis yang dilakukan RPC sebelum transaksi dikirim ke jaringan.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Commitment",
+      "id": "tingkat komitmen",
+      "arti": "Seberapa pasti status yang diminta dari RPC: processed, confirmed, atau finalized.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Processed",
+      "id": "diproses",
+      "arti": "Tingkat komitmen terendah. Transaksi sudah diproses node, tetapi masih bisa batal.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Confirmed",
+      "id": "terkonfirmasi",
+      "arti": "Transaksi sudah disetujui mayoritas besar validator.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Finalized",
+      "id": "final",
+      "arti": "Transaksi sudah final dan praktis tidak mungkin dibatalkan.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Durable nonce",
+      "id": "nonce tahan lama",
+      "arti": "Pengganti recent blockhash agar transaksi bisa ditandatangani sekarang dan dikirim jauh kemudian.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Transaction size limit",
+      "id": "batas ukuran transaksi",
+      "arti": "Ukuran maksimum transaksi: 1.232 byte untuk legacy dan v0, 4.096 byte untuk format v1.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Wire format",
+      "id": "format kirim",
+      "arti": "Bentuk byte transaksi yang dikirim lewat jaringan.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Serialize / Deserialize",
+      "id": "serialisasi / deserialisasi",
+      "arti": "Mengubah data menjadi deretan byte, dan sebaliknya.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Transaction logs",
+      "id": "log transaksi",
+      "arti": "Catatan pesan yang ditulis program saat transaksi dijalankan, berguna untuk mencari kesalahan.",
+      "kategori": "Transaksi"
+    },
+    {
+      "en": "Program",
+      "id": "program",
+      "arti": "Kode yang berjalan di Solana, sebutan lain untuk smart contract. Program tidak menyimpan data di dalam dirinya.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Program ID",
+      "id": "ID program",
+      "arti": "Alamat akun program, dipakai untuk memanggil program tersebut.",
+      "kategori": "Program"
+    },
+    {
+      "en": "System Program",
+      "id": "System Program",
+      "arti": "Program bawaan untuk membuat akun dan memindahkan SOL. Alamatnya 11111111111111111111111111111111.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Native program",
+      "id": "program bawaan",
+      "arti": "Program yang sudah tertanam di perangkat lunak validator, misalnya System Program.",
+      "kategori": "Program"
+    },
+    {
+      "en": "BPF Loader",
+      "id": "pemuat BPF",
+      "arti": "Program bawaan yang memuat dan menjalankan program buatan developer.",
+      "kategori": "Program"
+    },
+    {
+      "en": "sBPF",
+      "id": "sBPF",
+      "arti": "Format bytecode program Solana, turunan dari eBPF.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Program Derived Address (PDA)",
+      "id": "alamat turunan program",
+      "arti": "Alamat yang dihitung dari ID program dan seed. Tidak punya kunci privat, sehingga hanya program itu yang bisa menandatanganinya.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Seeds",
+      "id": "benih (seed)",
+      "arti": "Data masukan untuk menghitung PDA, misalnya teks dan alamat pengguna.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Bump",
+      "id": "bump",
+      "arti": "Angka tambahan agar hasil perhitungan PDA tidak jatuh di kurva Ed25519.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Cross-Program Invocation (CPI)",
+      "id": "pemanggilan antarprogram",
+      "arti": "Ketika sebuah program memanggil program lain di dalam transaksi yang sama.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Anchor",
+      "id": "Anchor",
+      "arti": "Framework populer untuk menulis program Solana dengan Rust secara lebih mudah dan aman.",
+      "kategori": "Program"
+    },
+    {
+      "en": "IDL (Interface Definition Language)",
+      "id": "deskripsi antarmuka",
+      "arti": "Berkas yang menjelaskan instruksi dan akun sebuah program, sehingga klien bisa memanggilnya.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Rust",
+      "id": "Rust",
+      "arti": "Bahasa pemrograman yang paling umum dipakai untuk menulis program Solana.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Upgrade authority",
+      "id": "otoritas pembaruan",
+      "arti": "Akun yang berhak memperbarui kode sebuah program.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Immutable program",
+      "id": "program permanen",
+      "arti": "Program yang otoritas pembaruannya sudah dihapus, sehingga kodenya tidak bisa diubah lagi.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Deploy",
+      "id": "menyebarkan (deploy)",
+      "arti": "Mengunggah program ke klaster agar bisa dipanggil.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Discriminator",
+      "id": "pembeda",
+      "arti": "Beberapa byte di awal data instruksi atau akun yang menunjukkan jenisnya.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Memo program",
+      "id": "program Memo",
+      "arti": "Program sederhana untuk menempelkan catatan teks pada transaksi.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Compute Budget Program",
+      "id": "program anggaran komputasi",
+      "arti": "Program bawaan untuk mengatur batas unit komputasi dan biaya prioritas.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Program logs (msg!)",
+      "id": "log program",
+      "arti": "Pesan yang ditulis program selama berjalan, muncul di logMessages transaksi.",
+      "kategori": "Program"
+    },
+    {
+      "en": "Reentrancy",
+      "id": "pemanggilan ulang",
+      "arti": "Program yang dipanggil kembali sebelum pemanggilan pertamanya selesai. Solana membatasi pola ini.",
+      "kategori": "Program"
+    },
+    {
+      "en": "SPL Token",
+      "id": "token SPL",
+      "arti": "Standar token di Solana (Solana Program Library). Dipakai untuk stablecoin, token proyek, dan NFT.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Token Program",
+      "id": "Token Program",
+      "arti": "Program yang mengelola token SPL. Alamatnya TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Token-2022 / Token Extensions",
+      "id": "Token-2022 / ekstensi token",
+      "arti": "Versi baru Token Program dengan fitur tambahan, misalnya metadata dan biaya transfer.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Mint",
+      "id": "mint",
+      "arti": "Akun yang mendefinisikan sebuah token: jumlah desimal, total pasokan, dan siapa yang boleh mencetak.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Mint authority",
+      "id": "otoritas cetak",
+      "arti": "Akun yang berhak mencetak token baru.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Freeze authority",
+      "id": "otoritas bekukan",
+      "arti": "Akun yang berhak membekukan akun token milik orang lain.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Token account",
+      "id": "akun token",
+      "arti": "Akun yang menyimpan saldo satu jenis token milik seseorang.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Associated Token Account (ATA)",
+      "id": "akun token terkait",
+      "arti": "Akun token \"resmi\" untuk pasangan wallet dan mint tertentu. Alamatnya bisa dihitung.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Decimals",
+      "id": "desimal",
+      "arti": "Jumlah angka di belakang koma sebuah token. SOL punya 9 desimal.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Supply",
+      "id": "pasokan",
+      "arti": "Jumlah total token yang sudah dicetak.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Mint (verb)",
+      "id": "mencetak",
+      "arti": "Membuat token baru dan menambahkannya ke sebuah akun token.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Burn",
+      "id": "membakar",
+      "arti": "Menghancurkan token sehingga pasokannya berkurang.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Wrapped SOL (wSOL)",
+      "id": "SOL terbungkus",
+      "arti": "SOL yang dibungkus menjadi token SPL agar bisa dipakai seperti token lain.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Stablecoin",
+      "id": "koin stabil",
+      "arti": "Token yang nilainya dipatok ke aset lain, misalnya dolar AS (USDC, USDT, USDG).",
+      "kategori": "Token"
+    },
+    {
+      "en": "NFT (Non-Fungible Token)",
+      "id": "token tak tergantikan",
+      "arti": "Token unik dengan jumlah 1 yang mewakili satu barang digital.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Fungible",
+      "id": "dapat dipertukarkan",
+      "arti": "Setiap unitnya setara, seperti uang. Kebalikan dari NFT.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Metadata",
+      "id": "metadata",
+      "arti": "Informasi tambahan sebuah token, misalnya nama, simbol, dan gambar.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Compressed NFT (cNFT)",
+      "id": "NFT terkompresi",
+      "arti": "NFT yang datanya diringkas memakai pohon Merkle agar jauh lebih murah dibuat.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Transfer hook",
+      "id": "kait transfer",
+      "arti": "Ekstensi Token-2022 yang menjalankan program tambahan setiap kali token ditransfer.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Airdrop (token)",
+      "id": "airdrop token",
+      "arti": "Pembagian token gratis oleh sebuah proyek. Waspada penipuan yang meminta seed phrase atau tanda tangan.",
+      "kategori": "Token"
+    },
+    {
+      "en": "Slot",
+      "id": "slot",
+      "arti": "Jendela waktu singkat ketika seorang leader boleh menghasilkan blok.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Block",
+      "id": "blok",
+      "arti": "Kumpulan transaksi yang diproses dalam satu slot.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Block height",
+      "id": "tinggi blok",
+      "arti": "Jumlah blok yang sudah dihasilkan sejak awal jaringan. Tidak sama dengan nomor slot, karena ada slot yang terlewat.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Epoch",
+      "id": "epoch",
+      "arti": "Periode yang terdiri dari banyak slot. Jadwal leader dan imbalan staking dihitung per epoch.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Leader",
+      "id": "pemimpin",
+      "arti": "Validator yang mendapat giliran menghasilkan blok pada slot tertentu.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Leader schedule",
+      "id": "jadwal pemimpin",
+      "arti": "Daftar giliran validator yang menjadi leader di setiap slot.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Proof of Stake (PoS)",
+      "id": "bukti kepemilikan",
+      "arti": "Mekanisme konsensus ketika bobot suara validator sebanding dengan SOL yang di-stake.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Proof of History (PoH)",
+      "id": "bukti sejarah",
+      "arti": "Jam kriptografis Solana yang membuktikan urutan dan jarak waktu antarperistiwa.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Tower BFT",
+      "id": "Tower BFT",
+      "arti": "Algoritma konsensus Solana berbasis PoH untuk mencapai kesepakatan antarvalidator.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Consensus",
+      "id": "konsensus",
+      "arti": "Proses validator menyepakati satu versi buku besar yang sama.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Fork",
+      "id": "percabangan",
+      "arti": "Keadaan ketika ada dua versi rantai blok yang bersaing untuk sementara.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Gossip",
+      "id": "gossip",
+      "arti": "Protokol node untuk saling bertukar informasi jaringan.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Turbine",
+      "id": "Turbine",
+      "arti": "Protokol Solana untuk menyebarkan data blok ke validator secara efisien.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Gulf Stream",
+      "id": "Gulf Stream",
+      "arti": "Mekanisme Solana yang meneruskan transaksi langsung ke leader berikutnya.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Stake",
+      "id": "stake",
+      "arti": "SOL yang dikunci dan didelegasikan ke validator untuk mengamankan jaringan.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Staking",
+      "id": "staking",
+      "arti": "Mendelegasikan SOL ke validator untuk mendapat imbalan.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Stake account",
+      "id": "akun stake",
+      "arti": "Akun yang menyimpan SOL yang sedang di-stake.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Delegation",
+      "id": "delegasi",
+      "arti": "Menyerahkan bobot stake ke validator pilihan tanpa menyerahkan kepemilikan SOL.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Liquid staking",
+      "id": "staking likuid",
+      "arti": "Staking yang memberimu token pengganti (misalnya mSOL atau jitoSOL) yang tetap bisa dipakai.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Inflation",
+      "id": "inflasi",
+      "arti": "Penambahan pasokan SOL baru dari waktu ke waktu sebagai imbalan staking.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Agave",
+      "id": "Agave",
+      "arti": "Perangkat lunak klien validator Solana yang dikembangkan oleh Anza.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Firedancer",
+      "id": "Firedancer",
+      "arti": "Klien validator Solana kedua, dikembangkan oleh Jump Crypto.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "Feature gate",
+      "id": "gerbang fitur",
+      "arti": "Saklar di jaringan untuk mengaktifkan perubahan protokol secara serentak.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "SIMD",
+      "id": "SIMD",
+      "arti": "Solana Improvement Document: proposal resmi untuk mengubah protokol Solana.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "TPS (transactions per second)",
+      "id": "transaksi per detik",
+      "arti": "Ukuran berapa banyak transaksi yang diproses jaringan setiap detik.",
+      "kategori": "Jaringan dan konsensus"
+    },
+    {
+      "en": "RPC (Remote Procedure Call)",
+      "id": "RPC",
+      "arti": "Cara aplikasi meminta data atau mengirim transaksi ke node Solana lewat internet.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "JSON-RPC",
+      "id": "JSON-RPC",
+      "arti": "Format permintaan RPC berbentuk JSON yang dipakai Solana.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "RPC endpoint",
+      "id": "alamat RPC",
+      "arti": "URL node RPC, misalnya https://api.devnet.solana.com.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "RPC provider",
+      "id": "penyedia RPC",
+      "arti": "Perusahaan yang menyediakan node RPC dengan batas akses lebih longgar, biasanya berbayar.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Rate limit",
+      "id": "batas permintaan",
+      "arti": "Batas jumlah permintaan ke RPC dalam rentang waktu tertentu. Jika terlampaui, RPC membalas error 429.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "WebSocket",
+      "id": "WebSocket",
+      "arti": "Koneksi dua arah yang tetap terbuka, dipakai untuk berlangganan pembaruan dari RPC.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Subscription",
+      "id": "langganan",
+      "arti": "Meminta RPC memberi kabar otomatis saat sesuatu berubah, misalnya saat transaksi terkonfirmasi.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "getBalance",
+      "id": "getBalance",
+      "arti": "Metode RPC untuk membaca saldo sebuah akun dalam lamport.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "getAccountInfo",
+      "id": "getAccountInfo",
+      "arti": "Metode RPC untuk membaca isi lengkap sebuah akun.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "getLatestBlockhash",
+      "id": "getLatestBlockhash",
+      "arti": "Metode RPC untuk mengambil blockhash terbaru dan tinggi blok valid terakhirnya.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "sendTransaction",
+      "id": "sendTransaction",
+      "arti": "Metode RPC untuk mengirim transaksi yang sudah ditandatangani.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "getTransaction",
+      "id": "getTransaction",
+      "arti": "Metode RPC untuk membaca detail transaksi berdasarkan tanda tangannya.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Explorer",
+      "id": "penjelajah blok",
+      "arti": "Situs untuk melihat akun dan transaksi, misalnya explorer.solana.com atau Solscan.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Solana CLI",
+      "id": "Solana CLI",
+      "arti": "Alat baris perintah resmi untuk mengelola keypair, klaster, dan program.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "solana-test-validator",
+      "id": "validator uji lokal",
+      "arti": "Perintah untuk menjalankan validator Solana di komputermu sendiri.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Solana Kit (@solana/kit)",
+      "id": "Solana Kit",
+      "arti": "Pustaka JavaScript/TypeScript modern dari Anza untuk berinteraksi dengan Solana. Penerus web3.js 1.x.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "web3.js",
+      "id": "web3.js",
+      "arti": "Pustaka JavaScript Solana versi lama yang masih banyak dipakai di proyek lama.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "SDK",
+      "id": "kit pengembangan",
+      "arti": "Kumpulan pustaka dan alat untuk membangun aplikasi.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Codec",
+      "id": "codec",
+      "arti": "Fungsi untuk mengubah data menjadi byte (encode) dan sebaliknya (decode).",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Encoder / Decoder",
+      "id": "pengode / pembaca kode",
+      "arti": "Bagian codec yang menulis byte (encoder) dan yang membaca byte (decoder).",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "bigint",
+      "id": "bigint",
+      "arti": "Tipe bilangan bulat JavaScript tanpa batas ukuran, ditulis dengan akhiran n (misalnya 5000n). Dipakai untuk lamport.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "TypeScript",
+      "id": "TypeScript",
+      "arti": "JavaScript dengan tipe data, sehingga banyak kesalahan ketahuan sebelum kode dijalankan.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Node.js",
+      "id": "Node.js",
+      "arti": "Lingkungan untuk menjalankan JavaScript/TypeScript di luar browser.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "npm",
+      "id": "npm",
+      "arti": "Pengelola paket Node.js untuk memasang pustaka seperti @solana/kit.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Devnet SOL",
+      "id": "SOL devnet",
+      "arti": "SOL untuk pengujian di devnet. Gratis dan tidak bernilai uang.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "LiteSVM",
+      "id": "LiteSVM",
+      "arti": "Mesin Solana ringan untuk menguji program dengan cepat tanpa validator penuh.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "SVM (Solana Virtual Machine)",
+      "id": "mesin virtual Solana",
+      "arti": "Lingkungan eksekusi tempat program Solana dijalankan.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Solana Pay",
+      "id": "Solana Pay",
+      "arti": "Standar pembayaran memakai tautan atau kode QR untuk transfer SOL dan token.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Blinks / Actions",
+      "id": "Blinks / Actions",
+      "arti": "Tautan yang bisa memicu transaksi Solana langsung dari situs atau media sosial.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "Indexer",
+      "id": "pengindeks",
+      "arti": "Layanan yang mengumpulkan dan merapikan data blockchain agar mudah dicari.",
+      "kategori": "RPC dan alat developer"
+    },
+    {
+      "en": "DeFi (Decentralized Finance)",
+      "id": "keuangan terdesentralisasi",
+      "arti": "Layanan keuangan seperti tukar, pinjam, dan tabung yang berjalan lewat program di blockchain.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "DEX (Decentralized Exchange)",
+      "id": "bursa terdesentralisasi",
+      "arti": "Tempat menukar token tanpa perantara terpusat.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "AMM (Automated Market Maker)",
+      "id": "pembuat pasar otomatis",
+      "arti": "Jenis DEX yang menentukan harga dengan rumus berdasarkan isi liquidity pool.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Liquidity pool",
+      "id": "kolam likuiditas",
+      "arti": "Kumpulan token yang disetor pengguna agar orang lain bisa bertukar token.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Liquidity",
+      "id": "likuiditas",
+      "arti": "Seberapa mudah sebuah aset dibeli atau dijual tanpa banyak menggeser harganya.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Swap",
+      "id": "tukar",
+      "arti": "Menukar satu token dengan token lain.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Slippage",
+      "id": "selip harga",
+      "arti": "Selisih antara harga yang diharapkan dan harga yang benar-benar didapat saat bertukar.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Aggregator",
+      "id": "agregator",
+      "arti": "Layanan yang mencari rute tukar terbaik di banyak DEX, misalnya Jupiter.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Oracle",
+      "id": "oracle",
+      "arti": "Layanan yang membawa data dari luar (misalnya harga) ke blockchain, seperti Pyth atau Switchboard.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "TVL (Total Value Locked)",
+      "id": "total nilai terkunci",
+      "arti": "Total nilai aset yang disimpan di sebuah protokol DeFi.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Lending protocol",
+      "id": "protokol pinjaman",
+      "arti": "Program tempat pengguna bisa meminjamkan atau meminjam aset dengan jaminan.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Collateral",
+      "id": "jaminan",
+      "arti": "Aset yang dikunci sebagai jaminan saat meminjam.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Liquidation",
+      "id": "likuidasi",
+      "arti": "Penjualan paksa jaminan ketika nilainya tidak lagi cukup menutupi pinjaman.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Yield",
+      "id": "imbal hasil",
+      "arti": "Keuntungan yang didapat dari menyetor atau meminjamkan aset.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "APY / APR",
+      "id": "APY / APR",
+      "arti": "Persentase imbal hasil tahunan, dengan bunga majemuk (APY) atau tanpa bunga majemuk (APR).",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "MEV (Maximal Extractable Value)",
+      "id": "nilai maksimal yang dapat diekstrak",
+      "arti": "Keuntungan yang didapat dengan mengatur urutan transaksi dalam blok.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Jito tip",
+      "id": "tip Jito",
+      "arti": "Pembayaran tambahan ke validator yang menjalankan klien Jito agar transaksi didahulukan.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Bridge",
+      "id": "jembatan",
+      "arti": "Layanan untuk memindahkan aset antar-blockchain. Sering menjadi sasaran peretasan, jadi gunakan dengan hati-hati.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "DAO (Decentralized Autonomous Organization)",
+      "id": "organisasi otonom terdesentralisasi",
+      "arti": "Organisasi yang keputusannya diambil lewat pemungutan suara di blockchain.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Governance",
+      "id": "tata kelola",
+      "arti": "Cara komunitas mengambil keputusan atas sebuah protokol, misalnya lewat voting token.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Superteam",
+      "id": "Superteam",
+      "arti": "Komunitas builder Solana di berbagai negara, termasuk Superteam Indonesia.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Grant",
+      "id": "hibah",
+      "arti": "Dana yang diberikan untuk membangun proyek yang bermanfaat, biasanya dibayar per milestone.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Hackathon",
+      "id": "hackathon",
+      "arti": "Kompetisi membangun proyek dalam waktu terbatas, sering berhadiah.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Bounty",
+      "id": "bounty / hadiah tugas",
+      "arti": "Hadiah untuk menyelesaikan tugas tertentu, misalnya menulis kode atau konten.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Market cap",
+      "id": "kapitalisasi pasar",
+      "arti": "Harga token dikali jumlah token yang beredar.",
+      "kategori": "DeFi dan ekosistem"
+    },
+    {
+      "en": "Phishing",
+      "id": "phishing",
+      "arti": "Penipuan yang meniru situs atau orang tepercaya untuk mencuri kunci atau membuat korban menandatangani transaksi jahat.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Drainer",
+      "id": "penguras wallet",
+      "arti": "Kode jahat yang menguras isi wallet setelah korban menandatangani transaksi tertentu.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Rug pull",
+      "id": "rug pull",
+      "arti": "Penipuan ketika pembuat proyek tiba-tiba menarik semua dana dan menghilang.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Scam token",
+      "id": "token penipuan",
+      "arti": "Token yang dikirim tanpa diminta untuk memancing korban membuka situs jahat.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Approval / Delegate",
+      "id": "izin / delegasi token",
+      "arti": "Izin bagi pihak lain untuk memindahkan tokenmu. Cabut izin yang tidak lagi diperlukan.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Audit",
+      "id": "audit",
+      "arti": "Pemeriksaan kode program oleh ahli keamanan untuk mencari celah sebelum dipakai publik.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Exploit",
+      "id": "eksploitasi",
+      "arti": "Serangan yang memanfaatkan celah keamanan pada kode atau sistem.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Signer check",
+      "id": "pemeriksaan penanda tangan",
+      "arti": "Pemeriksaan di program bahwa akun tertentu benar-benar menandatangani transaksi.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Owner check",
+      "id": "pemeriksaan pemilik",
+      "arti": "Pemeriksaan di program bahwa sebuah akun benar dimiliki program yang diharapkan.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Transaction preview",
+      "id": "pratinjau transaksi",
+      "arti": "Tampilan wallet yang menunjukkan perkiraan hasil transaksi sebelum kamu menandatanganinya.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Bug bounty",
+      "id": "program hadiah celah",
+      "arti": "Hadiah dari sebuah proyek bagi siapa pun yang menemukan dan melaporkan celah keamanan.",
+      "kategori": "Keamanan"
+    },
+    {
+      "en": "Social engineering",
+      "id": "rekayasa sosial",
+      "arti": "Teknik menipu orang (bukan sistem) agar menyerahkan informasi rahasia.",
+      "kategori": "Keamanan"
+    }
+  ]
+}

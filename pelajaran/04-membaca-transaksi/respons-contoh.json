@@ -1,0 +1,27 @@
+{
+  "_catatan": "Contoh yang disusun manual mengikuti format respons RPC getTransaction (encoding json). Bukan transaksi sungguhan.",
+  "slot": 123456789,
+  "blockTime": 1764288000,
+  "version": 0,
+  "meta": {
+    "err": null,
+    "fee": 5000,
+    "preBalances": [100000000, 0, 1],
+    "postBalances": [89995000, 10000000, 1],
+    "loadedAddresses": { "writable": [], "readonly": [] },
+    "logMessages": [
+      "Program 11111111111111111111111111111111 invoke [1]",
+      "Program 11111111111111111111111111111111 success"
+    ]
+  },
+  "transaction": {
+    "signatures": ["5jenzuSama3Rnzn92BFDpxPvWpZGjFXo5DVhtU87tP9jykaVXpRZXGQK1rmwfJV83E8V2ZayhtzFEHSAoXCw3w77"],
+    "message": {
+      "accountKeys": [
+        "AKnL4NNf3DGWZJS6cPknBuEGnVsV4A4m5tgebLHaRSZ9",
+        "9hSR6S7WPtxmTojgo6GG3k4yDPecgJY292j7xrsUGWBu",
+        "11111111111111111111111111111111"
+      ]
+    }
+  }
+}
